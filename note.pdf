@@ -1,0 +1,102 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+6 0 obj
+<< /Length 2358 >>
+stream
+BT
+/F1 10 Tf
+54 750 Td
+14 TL
+/F2 11 Tf
+(A New Upper Bound for the \\(5, 14\\)-Cage: n\\(5, 14\\) <= 205,320) Tj T*
+/F1 9.5 Tf
+(Andrew Ramos | 16 Dec 2026 | github.com/bardly123jsbn/cage-5-14-record) Tj T*
+/F1 9.5 Tf
+(Merged in daniel-munro/leaps-in-bounds PR #548 \\(2026-12-16\\)) Tj T*
+/F1 9.5 Tf
+() Tj T*
+/F2 11 Tf
+(ABSTRACT) Tj T*
+/F1 9.5 Tf
+(We construct an explicit connected, bipartite, vertex-transitive 5-regular) Tj T*
+/F1 9.5 Tf
+(Cayley graph of exact girth 14 and diameter 12 on PGL\\(2, 59\\) of order) Tj T*
+/F2 11 Tf
+(59 * \\(59^2 - 1\\) = 205,320, establishing n\\(5, 14\\) <= 205,320.) Tj T*
+/F1 9.5 Tf
+(This improves the Dec 10, 2026 record of 300,696 \\(PGL\\(2, 67\\), pinetail-a\\)) Tj T*
+/F1 9.5 Tf
+(by 95,376 vertices \\(-31.72%\\) and Hashimoto \\(2026\\) 388,944 by 183,624 \\(-47.21%\\).) Tj T*
+/F1 9.5 Tf
+() Tj T*
+/F2 11 Tf
+(GENERATORS IN PGL\\(2, 59\\) \ PSL\\(2, 59\\)  \\(all det non-square mod 59\\)) Tj T*
+/F1 9.5 Tf
+(  g1 = [[1,  3], [51, 37]]  \\(inv = g2, det =  2, Legendre = -1\\)) Tj T*
+/F1 9.5 Tf
+(  g2 = [[1, 35], [ 5,  8]]  \\(inv = g1, det = 10, Legendre = -1\\)) Tj T*
+/F1 9.5 Tf
+(  g3 = [[1, 47], [54, 43]]  \\(inv = g4, det = 42, Legendre = -1\\)) Tj T*
+/F1 9.5 Tf
+(  g4 = [[1, 14], [55, 11]]  \\(inv = g3, det =  8, Legendre = -1\\)) Tj T*
+/F1 9.5 Tf
+(  g5 = [[1, 50], [34, 58]]  \\(inv = g5, det = 10, Legendre = -1, involution\\)) Tj T*
+/F1 9.5 Tf
+() Tj T*
+/F2 11 Tf
+(RECORD PROGRESSION FOR n\\(5, 14\\)  \\(Moore lower bound: 10,926\\)) Tj T*
+/F1 9.5 Tf
+(  Hashimoto \\(2026\\)                     PGL\\(2, 73\\)    388,944) Tj T*
+/F1 9.5 Tf
+(  pinetail-a \\(PR #391, Dec 10, 2026\\)   PGL\\(2, 67\\)    300,696  \\(-88,248\\)) Tj T*
+/F2 11 Tf
+(  This work  \\(PR #548, Dec 16, 2026\\)   PGL\\(2, 59\\)    205,320  \\(-95,376, -31.7%\\)) Tj T*
+/F1 9.5 Tf
+() Tj T*
+/F2 11 Tf
+(VERIFICATION) Tj T*
+/F1 9.5 Tf
+(  1. python3 verify_cage_5_14.py  -> VALID \\(N=205320, k=5, girth=14, diam=12\\)) Tj T*
+/F1 9.5 Tf
+(  2. python3 cage-5-14-upper-205320.py  -> 1,625,456 bytes sparse6) Tj T*
+/F1 9.5 Tf
+(     SHA-256: 2dc55106fcd3590e02d1a002475390684af5344ba61ca4bd8aaefe687c4b6a11) Tj T*
+/F1 9.5 Tf
+() Tj T*
+/F2 11 Tf
+(AI DISCLOSURE) Tj T*
+/F1 9.5 Tf
+(  Search engine, generator, verifier, and note were developed with) Tj T*
+/F1 9.5 Tf
+(  computational AI assistance, directed and reviewed by Andrew Ramos.) Tj T*
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000319 00000 n 
+0000000392 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2802
+%%EOF

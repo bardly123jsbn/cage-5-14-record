@@ -1,0 +1,60 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+
+\title{A New Upper Bound for the $(5, 14)$-Cage: $n(5, 14) \le 205{,}320$}
+\author{Andrew Ramos\thanks{Independent researcher. Archive, generator, and verifier: \url{https://github.com/bardly123jsbn/cage-5-14-record}. Merged into the \texttt{leaps-in-bounds} ledger as \url{https://github.com/daniel-munro/leaps-in-bounds/pull/548}. Search engine, generator, verifier, and drafting were developed with computational AI assistance; all mathematical claims are verified deterministically by exact group arithmetic and full connected-component BFS.}}
+\date{December 16, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A $(k, g)$-cage is a $k$-regular graph of girth $g$ with the minimum possible number of vertices $n(k, g)$. We construct an explicit connected, bipartite, vertex-transitive $5$-regular Cayley graph of exact girth $14$ and diameter $12$ on the projective general linear group $\mathrm{PGL}(2, 59)$ of order $59(59^2 - 1) = 205{,}320$, establishing
+\[
+n(5, 14) \le 205{,}320.
+\]
+This improves the December 2026 record of $300{,}696$ ($\mathrm{PGL}(2, 67)$) by $95{,}376$ vertices ($-31.72\%$) and Hashimoto's 2026 bound of $388{,}944$ ($\mathrm{PGL}(2, 73)$) by $183{,}624$ vertices ($-47.21\%$). The construction is archived with a deterministic \texttt{sparse6} generator and a zero-dependency full-graph verifier.
+\end{abstract}
+
+\section{Construction}
+Let $p = 59$ and consider the projective general linear group $\mathrm{PGL}(2, 59)$ of order $p(p^2 - 1) = 205{,}320$. Every element of the non-identity coset $\mathrm{PGL}(2, 59) \setminus \mathrm{PSL}(2, 59)$ is represented by a $2 \times 2$ matrix over $\mathbb{F}_{59}$ whose determinant is a quadratic non-residue modulo $59$. Consequently, any Cayley graph $\mathrm{Cay}(\mathrm{PGL}(2, 59), S)$ with a symmetric generating set $S = S^{-1} \subset \mathrm{PGL}(2, 59) \setminus \mathrm{PSL}(2, 59)$ is automatically bipartite and therefore contains no odd cycles.
+
+We take $S = \{g_1, g_2, g_3, g_4, g_5\}$ consisting of two inverse pairs ($g_2 = g_1^{-1}$, $g_4 = g_3^{-1}$) and one involution ($g_5 = g_5^{-1}$), normalized so that the first nonzero entry is $1$:
+\[
+g_1 = \begin{pmatrix} 1 & 3 \\ 51 & 37 \end{pmatrix}, \quad
+g_2 = \begin{pmatrix} 1 & 35 \\ 5 & 8 \end{pmatrix}, \quad
+g_3 = \begin{pmatrix} 1 & 47 \\ 54 & 43 \end{pmatrix}, \quad
+g_4 = \begin{pmatrix} 1 & 14 \\ 55 & 11 \end{pmatrix}, \quad
+g_5 = \begin{pmatrix} 1 & 50 \\ 34 & 58 \end{pmatrix}.
+\]
+Their determinants modulo $59$ are $2, 10, 42, 8, 10$ respectively, all of which satisfy $\left(\frac{\det g_i}{59}\right) = -1$.
+
+\begin{theorem}
+The Cayley graph $\mathrm{Cay}(\mathrm{PGL}(2, 59), S)$ is connected, bipartite, $5$-regular, vertex-transitive, has order $205{,}320$, diameter $12$, and exact girth $14$. Hence $n(5, 14) \le 205{,}320$.
+\end{theorem}
+
+\section{Search and Verification}
+The generating set $S$ was found using a 16-thread Numba-JIT greedy generator-by-generator search (\texttt{search\_cage\_shatter.py}) that builds $S$ incrementally while enforcing zero collisions in an L2-cache-resident BFS ball of radius $6$ (eliminating all cycles of length $\le 12$, and by bipartiteness all cycles of length $13$). On an AMD Ryzen~7 9800X3D, the search first found a $226{,}920$-vertex $(5, 14)$-graph on $\mathrm{PGL}(2, 61)$ in $10.35\,\mathrm{s}$ and then this $205{,}320$-vertex graph on $\mathrm{PGL}(2, 59)$ in $11.27\,\mathrm{s}$.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{llrr}
+\toprule
+Source & Group & Order $N$ & Reduction \\
+\midrule
+Hashimoto (2026) & $\mathrm{PGL}(2, 73)$ & $388{,}944$ & --- \\
+\texttt{pinetail-a} (\texttt{leaps-in-bounds} PR \#391, Dec 2026) & $\mathrm{PGL}(2, 67) \setminus \mathrm{PSL}(2, 67)$ & $300{,}696$ & $-88{,}248$ \\
+\textbf{This work (\texttt{leaps-in-bounds} PR \#548, Dec 2026)} & $\mathrm{PGL}(2, 59) \setminus \mathrm{PSL}(2, 59)$ & $\mathbf{205{,}320}$ & $\mathbf{-95{,}376}$ ($-31.72\%$) \\
+\bottomrule
+\end{tabular}
+\caption{Progression of upper bounds for the $(5, 14)$-cage $n(5, 14)$ (Moore lower bound: $10{,}926$).}
+\end{table}
+
+Independent verification is provided by \texttt{verify\_cage\_5\_14.py}, which checks distinctness, symmetry ($S = S^{-1}$), non-square determinants, and performs a full connected-component BFS over all $205{,}320$ vertices from the identity element, confirming connectedness, bipartiteness, $5$-regularity, diameter $12$, and exact girth $14$. The deterministic \texttt{sparse6} generator \texttt{cage-5-14-upper-205320.py} emits $1{,}625{,}456$ bytes with SHA-256 \texttt{2dc55106fcd3590e02d1a002475390684af5344ba61ca4bd8aaefe687c4b6a11}.
+
+\end{document}

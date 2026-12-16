@@ -2,7 +2,7 @@
 
 **Author:** Andrew Ramos (with computational AI assistance)
 **Date:** 15 December 2026
-**Status:** Verified exact $(5, 14)$-graph on `PGL(2, 59)` of order **205,320**, improving the December 2026 record of `300,696` (`PGL(2, 67)`, `pinetail-a` / `leaps-in-bounds` PR #391) by **$-95{,}376$ vertices ($-31.72\%$)** and the prior Exoo–Jajcay literature bound of `388,944` (`PGL(2, 73)`) by **$-183{,}624$ vertices ($-47.21\%$)**.
+**Status:** Verified exact $(5, 14)$-graph on `PGL(2, 59)` of order **205,320** — officially merged into [`daniel-munro/leaps-in-bounds#548`](https://github.com/daniel-munro/leaps-in-bounds/pull/548) on Dec 16, 2026, improving the December 10, 2026 record of `300,696` (`PGL(2, 67)`, `pinetail-a` / PR #391) by **$-95{,}376$ vertices ($-31.72\%$)** and Hashimoto's 2026 bound of `388,944` (`PGL(2, 73)`) by **$-183{,}624$ vertices ($-47.21\%$)**.
 
 ## Summary of Construction
 
@@ -27,7 +27,7 @@ The symmetric generating set $S \subset \mathrm{PGL}(2, 59) \setminus \mathrm{PS
 
 | Source | Group / Method | Order $N$ | Improvement |
 |---|---|---:|---:|
-| Exoo–Jajcay / Literature | $\mathrm{PGL}(2, 73)$ | $388{,}944$ | — |
+| Hashimoto (2026) | $\mathrm{PGL}(2, 73)$ | $388{,}944$ | — |
 | `pinetail-a` (`leaps-in-bounds` PR #391, Dec 2026) | $\mathrm{PGL}(2, 67) \setminus \mathrm{PSL}(2, 67)$ | $300{,}696$ | $-88{,}248$ |
 | **This work (Dec 15, 2026)** | **$\mathrm{PGL}(2, 59) \setminus \mathrm{PSL}(2, 59)$** | **$205{,}320$** | **$-95{,}376$ ($-31.7\%$)** |
 

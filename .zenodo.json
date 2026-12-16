@@ -1,0 +1,33 @@
+{
+  "title": "A New Upper Bound for the (5, 14)-Cage via a Bipartite Cayley Graph on PGL(2, 59)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Explicit construction and deterministic sparse6 generator for a connected, bipartite, vertex-transitive 5-regular Cayley graph of exact girth 14 and order 205,320 on PGL(2, 59) \\ PSL(2, 59), establishing n(5, 14) <= 205,320. Improves the December 10, 2026 record of 300,696 (PGL(2, 67), pinetail-a) by 95,376 vertices (-31.72%) and Hashimoto's 2026 bound of 388,944 (PGL(2, 73)) by 183,624 vertices (-47.21%). Merged into daniel-munro/leaps-in-bounds as PR #548. Includes zero-dependency full-BFS verifier, deterministic sparse6 generator, research note, and LF-normalized SHA-256 checksums.",
+  "creators": [
+    {
+      "name": "Ramos, Andrew"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "cage graphs",
+    "girth",
+    "Cayley graphs",
+    "PGL(2, q)",
+    "extremal graph theory",
+    "combinatorics"
+  ],
+  "publication_date": "2026-12-16",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/bardly123jsbn/cage-5-14-record",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/daniel-munro/leaps-in-bounds/pull/548",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    }
+  ]
+}
