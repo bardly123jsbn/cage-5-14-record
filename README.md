@@ -1,5 +1,7 @@
 # New World Record Upper Bound for the $(5, 14)$-Cage: $n(5, 14) \le 205{,}320$
 
+> **Status (19 December 2026).** The bound n(5,14) ≤ 205,320 given here was the `leaps-in-bounds` record when it was merged (PR #548, 16 December 2026) and is correct as a graph. It is no longer the best known: `YusufEfeEser` certified n(5,14) ≤ 158,928 on 18 December 2026. Read "new world record" below as of the date of submission.
+
 **Author:** Andrew Ramos (with computational AI assistance)
 **Date:** 15 December 2026
 **Status:** Verified exact $(5, 14)$-graph on `PGL(2, 59)` of order **205,320** — officially merged into [`daniel-munro/leaps-in-bounds#548`](https://github.com/daniel-munro/leaps-in-bounds/pull/548) on Dec 16, 2026, improving the December 10, 2026 record of `300,696` (`PGL(2, 67)`, `pinetail-a` / PR #391) by **$-95{,}376$ vertices ($-31.72\%$)** and Hashimoto's 2026 bound of `388,944` (`PGL(2, 73)`) by **$-183{,}624$ vertices ($-47.21\%$)**.
